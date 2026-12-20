@@ -45,8 +45,6 @@ I like working across the stack, from low-level window management to graphical i
 
 - **Email:** [loji0mode0try@gmail.com](mailto:loji0mode0try@gmail.com)
 - **Discord:** `infinitisup`
-- **LinkedIn:** [loji-mode](https://www.linkedin.com/in/loji-mode-b23386422)
-- **GitHub:** [@loji8mode](https://github.com/loji8mode)
 
 ---
 

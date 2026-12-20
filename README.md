@@ -1,109 +1,53 @@
 # Hi, I'm loji8mode 👋
 
-### Python & Linux Developer | Open Source Enthusiast | Creator of KohikoWM
+**Linux & Desktop Software Developer · C++ / Python · Open Source Enthusiast**
 
-I'm a developer from Ukraine who enjoys building software, exploring Linux internals, and creating open-source projects.
+I'm a developer from 🇺🇦 Ukraine and a college student studying **Information Systems and Technologies**. I enjoy building software I can use every day, understanding how systems work under the hood, and turning experiments into open-source projects.
 
-My main interests are Python automation, Linux development, desktop applications, system programming, and web technologies.
+I primarily work on **Linux desktop software**, **C++ system applications**, **Python automation**, and **AI/LLM integrations**. I use **Arch Linux** as my daily operating system.
 
-Currently studying in college and continuously improving my programming skills through personal and open-source projects.
+## 🚀 What I'm Building
 
----
+| Project | Description | Stack |
+| --- | --- | --- |
+| 🖥️ **[KohikoDE](https://github.com/loji8mode/KohikoDE)** | Lightweight X11 desktop environment with its own tiling window manager, panel, launcher, lock screen, settings and native utilities. | C++20, Xlib, X11 |
+| 🎮 **[hikoLauncher](https://github.com/loji8mode/hikoLauncher)** | Independent, Linux-first Minecraft: Java Edition launcher with instance, mod and server management. Official Microsoft authentication is under development, with production access pending external approval. | C++20, Qt 6 |
+| 📚 **[Homework Planner](https://github.com/loji8mode/Homework-Planner)** | Android assignment planner that combines a Flutter app, a C++ backend and LLM-assisted extraction from authorized sources. | Flutter, Dart, C++, SQLite, LLMs |
+| 🔄 **[Arch Auto Update](https://github.com/loji8mode/Arch-auto-update)** | Arch Linux update manager that downloads updates in the background and installs them only after user confirmation. | Python, PySide6, systemd, Polkit |
+| 🤖 **[Claude Archive Viewer](https://github.com/loji8mode/claude-archive-viewer)** | Converts exported Claude conversations into a local, interactive, offline HTML viewer. | Python, HTML, JavaScript |
 
-## 🚀 About Me
+### Other Projects
 
-- 🐧 Linux enthusiast and daily Linux user
-- 🐍 Learning Python and building automation tools
-- 🖥️ Creator of KohikoWM
-- ⚡ Interested in system programming and desktop applications
-- 🌐 Interested in web development and open-source software
-- 🤖 Exploring AI and LLM technologies
-- 🇺🇦 Based in Ukraine
-- 🌍 English: B2
-
----
+- 🛒 **[Django Marketplace](https://github.com/loji8mode/terminal-marketplace-python)** — an online marketplace application built with Python and Django.
+- 🌐 **[Terminal Marketplace (JavaScript)](https://github.com/loji8mode/terminal-marketplace-java-script)** — an earlier marketplace project using JavaScript.
 
 ## 🛠️ Technologies & Tools
 
-### Languages
+**Languages:** C++, Python, Dart, JavaScript, Bash, HTML, CSS
 
-- Python
-- JavaScript
-- C++
-- HTML
-- CSS
-- Bash
+**Desktop & systems:** Linux, Arch Linux, X11, Xlib, Qt 6, PySide6, systemd, Git
 
-### Technologies
+**Mobile & backend:** Flutter, SQLite, CMake, HTTP APIs
 
-- Linux
-- Git
-- Open Source Development
-- Desktop Applications
-- Web Development
-- Python Automation
-- LLM Applications
+**AI:** Local LLMs, llama.cpp, Qwen, LLM-backed applications and automation
 
----
-
-## 📌 Featured Projects
-
-### 🖥️ KohikoWM
-Custom Linux Window Manager built as a personal open-source project.
-
-**Repository:**  
-https://github.com/loji8mode/kohikoWM
-
----
-
-### 🛒 Terminal Marketplace
-Marketplace application developed with JavaScript.
-
-**Repository:**  
-https://github.com/loji8mode/terminal-marketplace-java-script
-
----
-
-### 🤖 Claude Archive Viewer
-Tool for browsing and managing exported Claude conversation archives.
-
-**Repository:**  
-https://github.com/loji8mode/claude-archive-viewer
-
----
+I like working across the stack, from low-level window management to graphical interfaces and backend services.
 
 ## 🎯 Current Focus
 
-- Python Development
-- Linux Development
-- Automation Tools
-- Desktop Applications
-- System Programming
-- AI & LLM Integrations
-- Open Source Projects
-
----
+- Developing and refining **KohikoDE** as a lightweight, usable Linux desktop environment.
+- Building **hikoLauncher** and improving native Linux application experiences.
+- Exploring locally hosted LLMs and integrating them into practical software.
+- Improving software reliability, UX, packaging and documentation.
+- Learning through independent projects and open-source development.
 
 ## 📫 Contact
 
-📧 Email: loji0mode0try@gmail.com
-
-💬 Discord: infinitisup
-
-💼 LinkedIn: https://www.linkedin.com/in/loji-mode-b23386422
-
-🐙 GitHub: https://github.com/loji8mode
+- **Email:** [loji0mode0try@gmail.com](mailto:loji0mode0try@gmail.com)
+- **Discord:** `infinitisup`
+- **LinkedIn:** [loji-mode](https://www.linkedin.com/in/loji-mode-b23386422)
+- **GitHub:** [@loji8mode](https://github.com/loji8mode)
 
 ---
 
-## 📈 Goals
-
-- Build useful open-source software
-- Improve Python and Linux development skills
-- Gain freelance experience
-- Contribute to interesting projects
-- Create software that helps people
-
----
-
-> “Learning by building.”
+> **Learning by building.**
